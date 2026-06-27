@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GTM Reports</title>
+<title>Market Intelligence</title>
 <style>
   :root{--cream:#faf8f3;--panel:#fffdf8;--ink:#262521;--muted:#746f64;--line:#ddd6c8;--grid:#ece6d9;
     --new:#b5462e;--building:#c8862a;--product:#3f6f6e;--commodity:#938d7d;--user:#34313a;--buyer:#7a5230;--enabler:#5b7a86;--accent:#b5462e;}
@@ -206,7 +206,7 @@
 </head>
 <body>
 <div class="engbar">
-  <div class="b"><strong>GTM Reports</strong>
+  <div class="b"><strong>Market Intelligence</strong>
     <span class="lbl">Report</span>
     <select id="pick" title="Choose a bundled report"></select>
   </div>
@@ -627,7 +627,7 @@
   }
   function renderPortfolio(){
     var m=R.meta||{},projects=R.projects||[],PC=pfColors(projects);
-    var html='<header class="top"><div><div class="kicker">'+esc(m.kicker||'')+'</div><h1>'+esc(m.title||'GTM Portfolio')+'</h1><div class="sub">'+esc(m.subtitle||'')+'</div></div></header>';
+    var html='<header class="top"><div><div class="kicker">'+esc(m.kicker||'')+'</div><h1>'+esc(m.title||'Market Intelligence')+'</h1><div class="sub">'+esc(m.subtitle||'')+'</div></div></header>';
     if(m.kpis) html+='<div class="kpis">'+m.kpis.map(function(k){return '<div class="kpi"><div class="l">'+esc(k.l)+'</div><div class="v">'+esc(k.v)+'<br><small>'+esc(k.s)+'</small></div></div>';}).join('')+'</div>';
     html+='<h2>Projects</h2><div class="pf-grid">'+projects.map(pfCard).join('')+'</div>';
     var leg='<div class="legend">'+projects.map(function(p){return '<span class="pf-cl" data-goto="'+esc(p.slug)+'"><span class="dot" style="background:'+(PC[p.slug]||C.ink)+'"></span> '+esc(p.name)+'</span>';}).join('')+'</div>';
@@ -650,7 +650,7 @@
       if((R.intel_signals&&R.intel_signals.length)||(R.intel_reports&&R.intel_reports.length)) tabs.push(['Intel',intelTab]);
       if(R.project) tabs.push(['Project',projectTab]);
       var ai=tabs.findIndex(function(t){return t[0]===activeTabName;});if(ai<0)ai=0;
-      var html='<header class="top"><div><div class="kicker">'+esc(m.kicker||'')+'</div><h1>'+esc(m.title||'GTM Report')+'</h1><div class="sub">'+esc(m.subtitle||'')+'</div></div><div class="sub" style="text-align:right">'+(m.version?'<span class="vbadge">v'+esc(m.version)+(m.generated?' · '+esc(m.generated):'')+'</span><br>':'')+'<span style="font-size:11px">'+esc(m.refs||'')+'</span></div></header>';
+      var html='<header class="top"><div><div class="kicker">'+esc(m.kicker||'')+'</div><h1>'+esc(m.title||'Market Intelligence')+'</h1><div class="sub">'+esc(m.subtitle||'')+'</div></div><div class="sub" style="text-align:right">'+(m.version?'<span class="vbadge">v'+esc(m.version)+(m.generated?' · '+esc(m.generated):'')+'</span><br>':'')+'<span style="font-size:11px">'+esc(m.refs||'')+'</span></div></header>';
       if(m.capline) html+='<div class="capline">'+m.capline+'</div>';
       if(m.kpis) html+='<div class="kpis">'+m.kpis.map(function(k){return '<div class="kpi"><div class="l">'+esc(k.l)+'</div><div class="v">'+esc(k.v)+'<br><small>'+esc(k.s)+'</small></div></div>';}).join('')+'</div>';
       html+='<nav class="tabs">'+tabs.map(function(t,i){return '<button data-i="'+i+'"'+(i===ai?' class="on"':'')+'>'+esc(t[0])+'</button>';}).join('')+'</nav>';

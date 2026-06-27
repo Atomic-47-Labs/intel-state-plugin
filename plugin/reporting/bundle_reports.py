@@ -307,8 +307,8 @@ def build_portfolio(bundle, sigdirs, branding=None):
     ]
     return {
         "schema": "portfolio-1", "kind": "portfolio",
-        "meta": {"kicker": branding.get("portfolio_kicker", "GTM Portfolio"),
-                 "title": branding.get("portfolio_title", "GTM Portfolio"),
+        "meta": {"kicker": branding.get("portfolio_kicker", "Market Intelligence"),
+                 "title": branding.get("portfolio_title", "Market Intelligence"),
                  "subtitle": branding.get("portfolio_subtitle", "Every active go-to-market motion at a glance"),
                  "kpis": kpis},
         "projects": projects, "signals": feed,
