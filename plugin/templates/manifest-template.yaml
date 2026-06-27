@@ -1,0 +1,113 @@
+---
+# Intel State Manifest Template
+# Copy this to your project as intel-state/manifest.yaml and customize.
+# All intel-* skills read this file to adapt to your domain.
+
+facility:
+  name: "Your Project Intel"          # Display name in all output
+  slug: your-project                   # Used as `domain` field in all records
+  version: 1
+  description: >
+    What this intel facility tracks. Describe the ecosystem, market, or
+    domain you're mapping. The harvester and ingest skills use this to
+    judge what findings are relevant.
+
+# Optional: describe the product this intel serves
+product:
+  current_offering: "Your Product Name"
+  description: >
+    What the product does, who it's for, and what intelligence matters.
+  target_market: "Your target market"
+
+# Optional: team members
+team:
+  - name: "Person Name"
+    role: "Role"
+    org: "Organization"
+
+vocabulary:
+  entity_label: Entity              # What to call entities in output
+  mandate_label: Engagement         # What to call mandates in output
+  id_prefix: PRJ                    # 2-4 letter prefix for all IDs
+  entity_id_format: "PRJ-E-{seq:03d}"
+  mandate_id_format: "PRJ-M-{seq:03d}"
+  signal_id_format: "PRJ-S-{seq:03d}"
+
+# Define the types of entities you'll track
+entity_types:
+  - "Vendor (major)"
+  - "Vendor (minor)"
+  - "Competitor (direct)"
+  - "Competitor (adjacent)"
+  - "Partner / complementary"
+  - "Regulatory body"
+  - "Industry association"
+  - "Customer / prospect"
+
+# Define the types of engagements you'll track
+mandate_types:
+  - "Integration partnership"
+  - "Licensing agreement"
+  - "Pilot deployment"
+  - "Research engagement"
+
+# Optional: categorized signal type examples (guides the harvester)
+signal_types:
+  positive:
+    - "Vendor announces partner program or API access"
+    - "Customer reports pain point our product solves"
+    - "Competitor loses a customer or gets negative press"
+  negative:
+    - "Vendor locks down data access"
+    - "Competitor launches competing feature"
+  neutral:
+    - "Vendor releases version update"
+    - "New startup enters the market"
+
+# Optional: weighted scoring for entity prioritization
+scoring_rubric:
+  strategic_value:
+    weight: 0.35
+    description: "How important is this entity to our strategy?"
+  market_coverage:
+    weight: 0.25
+    description: "How much of our target market does this entity reach?"
+  accessibility:
+    weight: 0.20
+    description: "How easy is it to engage with or get data from this entity?"
+  competitive_intelligence:
+    weight: 0.20
+    description: "What can we learn about the competitive landscape?"
+
+# Tiered research questions — the orchestrator and harvester use these
+research_agenda:
+  p0_immediate:
+    - "Your most urgent research question"
+  p1_near_term:
+    - "Important but not blocking"
+  p2_medium_term:
+    - "Useful to know eventually"
+  p3_watch:
+    - "Keep an eye on"
+
+inbox:
+  path: inbox/
+  processed_path: inbox/processed/
+  accepted_extensions: [pdf, md, txt, csv, png, jpg, jpeg, url, urls]
+
+staleness_threshold_days: 14
+
+next_id_counters:
+  entity: 1
+  mandate: 1
+  signal: 1
+
+created: 2026-01-01
+last_updated: 2026-01-01
+
+# ── Dashboard ──
+# The dashboard is configured separately in intel-state/dashboard/config.yaml.
+# Entity YAML files can include optional Wardley map positioning:
+#   wardley_evo: 0.68    # Evolution (0=Genesis, 1=Commodity)
+#   wardley_val: 0.72    # Value chain (0=invisible, 1=visible)
+# Run: node intel-state/dashboard/generate.js

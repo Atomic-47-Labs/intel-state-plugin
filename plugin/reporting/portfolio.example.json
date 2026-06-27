@@ -1,0 +1,18 @@
+{
+  "_comment": "Copy to portfolio.json. Lists standalone intel-state facilities to fold into the portfolio map, and brands the cover. All fields optional.",
+
+  "portfolio_title": "GTM Portfolio",
+  "portfolio_kicker": "Your Org · GTM Portfolio",
+  "portfolio_subtitle": "Every active go-to-market motion at a glance",
+
+  "_external_comment": "Standalone intel-state/ roots (each contains manifest.yaml + reports/data/*.report.json). An external facility OVERRIDES a same-slug domain found under <facility>/domains/, so you can migrate a domain out without deleting the original.",
+  "external_facilities": [
+    "/absolute/path/to/project-a/intel-state",
+    "/absolute/path/to/project-b/intel-state"
+  ],
+
+  "_overrides_comment": "For half-migrated facilities whose signals / reports / project-state live elsewhere than their report.json (slug -> dir). Leave empty {} if unused.",
+  "signal_overrides": {},
+  "report_overrides": {},
+  "project_state_overrides": {}
+}

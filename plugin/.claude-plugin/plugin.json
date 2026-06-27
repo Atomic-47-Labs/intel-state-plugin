@@ -1,0 +1,26 @@
+{
+  "name": "intel-state",
+  "displayName": "Intel State",
+  "version": "1.0.0",
+  "description": "A portable, manifest-driven intelligence facility for Claude Code. Seven skills stand up an intel-state/ for any domain — scaffold it, map ecosystems, track entities, harvest research, ingest documents, run overnight sweeps — plus a reporting engine that builds an interactive GTM portfolio map (consolidated positioning map, signal timeline + entity network, value-vs-cost, milestone timelines, per-project Intel & Project tabs) and a self-contained per-facility dashboard. Generic and domain-agnostic: all behaviour is driven by manifest.yaml.",
+  "author": {
+    "name": "Atomic 47 Labs",
+    "url": "https://atomic47.co"
+  },
+  "homepage": "https://github.com/Atomic-47-Labs/intel-state-plugin",
+  "repository": "https://github.com/Atomic-47-Labs/intel-state-plugin",
+  "license": "MIT",
+  "keywords": [
+    "intelligence",
+    "competitive-intelligence",
+    "entity-tracking",
+    "research",
+    "harvesting",
+    "gtm",
+    "portfolio",
+    "reporting",
+    "wardley",
+    "manifest-driven",
+    "atomic47"
+  ]
+}

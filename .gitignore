@@ -1,0 +1,8 @@
+.DS_Store
+*.zip
+__pycache__/
+*.pyc
+# generated reports / local config
+plugin/reporting/portfolio.json
+plugin/reporting/*-reports.html
+plugin/reporting/gtm-reports.html

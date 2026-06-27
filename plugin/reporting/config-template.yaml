@@ -1,0 +1,33 @@
+# Dashboard Configuration
+# Copy this to intel-state/dashboard/config.yaml and customize.
+# All fields are optional — the generator uses sensible defaults.
+
+# Override the facility name shown in the dashboard header.
+# Default: reads from manifest.yaml facility.name
+facility_name: "Your Project Intel"
+
+# Home node — your product's position on the Wardley map.
+# If omitted, the Wardley map shows only tracked entities with no "us" marker.
+home_name: "Your Product"
+home_evo: 0.15
+home_val: 0.92
+home_summary: >
+  Description of your product and its position in the ecosystem.
+  This text appears in the battlecard panel when you click the home node.
+home_relationships:
+  - PRJ-E-001
+  - PRJ-E-002
+home_key_facts:
+  - "Key fact about your product"
+  - "Another important detail"
+home_risks:
+  - "Strategic risk to highlight"
+
+# Value chain labels (Y-axis, top to bottom, up to 5 labels).
+# Default: VISIBLE, User-facing, Middleware, Infrastructure, INVISIBLE
+value_chain_labels:
+  - "VISIBLE"
+  - "User-facing"
+  - "Middleware"
+  - "Infrastructure"
+  - "INVISIBLE"

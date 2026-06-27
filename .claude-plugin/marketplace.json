@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "intel-state-plugin",
+  "owner": {
+    "name": "Atomic 47 Labs",
+    "url": "https://atomic47.co"
+  },
+  "description": "The intel-state marketplace — a portable, manifest-driven intelligence facility for Claude Code: scaffold a domain, harvest and ingest signals, track entities, run overnight research, and publish an interactive GTM portfolio map.",
+  "plugins": [
+    {
+      "name": "intel-state",
+      "source": "./plugin",
+      "description": "Portable intelligence facility: 7 skills + a reporting engine + a per-facility dashboard. Stand up an intel-state/ for any domain from a single manifest.yaml, then publish an interactive GTM portfolio map.",
+      "category": "productivity"
+    }
+  ]
+}
